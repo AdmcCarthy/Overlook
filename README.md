@@ -37,7 +37,7 @@ family. The detuned WebP files in `images/` are committed; the originals are not
 uv sync
 uv run python scripts/build_images.py     # images/*.webp from the originals (set OVERLOOK_IMAGES to move them)
 uv run python scripts/build_site.py       # -> _site/ (SubScout runtime copied from the installed package)
-uv run pytest                             # data, pictures, markup; OVERLOOK_LINKS=1 also checks every live link
+uv run python -m pytest                             # data, pictures, markup; OVERLOOK_LINKS=1 also checks every live link
 ```
 
 `?theme=light` or `?theme=dark` on the page forces a scheme (for screenshots). Pushing to `main` runs the tests,
